@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://kit.fontawesome.com/c6e57819e7.js" crossorigin="anonymous"></script>
+    <title>BEST AGENCY</title>
+</head>
+<body>
+    <nav class="flex  justify-around items-center px-10 py-3 ml-auto mr-auto backdrop-blur-md shadow-lg top-0 left-0 right-0 fixed" style="background-color: #ffffff7a;">
+        <h1 class="text-[#333333] text-3xl font-bold"><a href="#HOME">BEST <span class="text-[#2e54ea]">AGENCY.</span></a></h1>
+        <ul class="hidden lg:flex gap-10">
+            <li><a class="text-[#333333] font-semibold hover:text-[#2e54ea]" href="#HOME">HOME</a></li>
+            <li><a class="text-[#333333] font-semibold hover:text-[#2e54ea]" href="#ABOUT_US">ABOUT US</a></li>
+            <li><a class="text-[#333333] font-semibold hover:text-[#2e54ea]" href="#DESTINATIONS">DESTINATIONS</a></li>
+            <li><a class="text-[#333333] font-semibold hover:text-[#2e54ea]" href="#WHY_US">WHY US</a></li>
+            <li><a class="text-[#333333] font-semibold hover:text-[#2e54ea]" href="#COMMENT">COMMENT</a></li>
+         </ul>
+        <button class="text-[#2e54ea] text-lg font-semibold px-4 py-2 border-2 border-[#2e54ea] rounded-[20px]  hover:border-[#333333] hover:text-[#333333] cursor-pointer">CONTACT US</button>
+    </nav>
+    <header id="HOME" style="background-image:
+    linear-gradient(rgba(0,0,0,0),rgba(0,0,0,0.5)),url(assets/pexels-k-enagonio-410168656-15046996.jpg);"
+    class="h-screen bg-center bg-top bg-cover flex flex-col justify-center items-start gap-20 px-20 m-[71px] rounded-[50px]">
+            <div class="text-white flex flex-col justify-center items-start gap-5">
+                <h1 class="text-4xl lg:text-6xl font-bold leading-[100px]">Wander Beyond<br>Explore Without Limits</h1>
+                <p class="text-2xl font-normal leading-[50px]">Frpm hidden gems to iconic landmarks,discover the journey that<br>make the world unfogettable.</p>
+            </div>
+            <button class="bg-[#2e54ea75] rounded-full px-8 py-4 backdrop-blur-md text-white text-lg flex flex-row justify-center items-center gap-5 px-10 cursor-pointer hover:bg-[#2e54ea10] border-[#2e54ea75] hover:border-2 hover:text-[#2e54ea]">See more<i class="fa-solid fa-arrow-right text-xl" style="color: rgb(255, 255, 255);"></i></button>
+    </header>
+    <div class="flex flex-row items-center justify-center bg-gray-100 py-10 rounded-xl shadow-lg relative">
+        <input type="text" placeholder="Search for destination..." class="bg-[#ffffffaa] border-2 border-[#0e54ea] rounded-full px-4 py-2 w-80 lg:w-120 text-[#333333] backdrop-blur-xl shadow-lg outline-none">
+        <i class="fa-solid fa-magnifying-glass bg-[#2e54ea] py-2 px-2 rounded-full absolute left-70 sm:left-80 lg:left-238" style="color: rgb(255, 255, 255);"></i>
+    </div>
+    <div id="ABOUT_US" class="h-screen flex flex-col sm:flex-col md:flex-col lg:flex-row justify-center items-center gap-20 px-10 py-10">
+        <img src="assets/Aboutimg.jpg" class="w-100 h-80 rounded-3xl shadow-2xl">
+        <div class="flex flex-col justify-around items-start gap-5">
+            <h1 class="text-4xl font-bold text-[#333333]">About Us</h1>
+            <p class="text-gray-500 font-normal leading-[20px]">Welcome to BEST AGENCY, your partner in creating unforgettable travel<br>
+            experiences. We believe that travel is more than just visiting new<br>
+            places; it is about discovering the soul of a destination. Whether<br>
+            you dream of exploring the vibrant streets of London, the artistic<br>
+            spirit of Barcelona, or the timeless mystery of the Giza Pyramids,<br>
+            our team is dedicated to crafting the perfect journey tailored just<br>
+            for you. Let us take care of the details so you can focus on making<br>
+            memories that last a lifetime.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <div class="flex flex-col items-start justify-center gap-2 p-3 bg-gray-100 rounded-xl w-40 shadow-md">
+                    <h1 class="text-[#2e54ea]">50+</h1>
+                    <p class="text-[#333333]">Destinations</p>
+                </div>
+                <div class="flex flex-col items-start justify-center gap-2 p-3 bg-gray-100 rounded-xl w-40 shadow-md">
+                    <h1 class="text-[#2e54ea]">200+</h1>
+                    <p class="text-[#333333]">Partner Hotels</p>
+                </div>
+                <div class="flex flex-col items-start justify-center gap-2 p-3 bg-gray-100 rounded-xl w-40 shadow-md">
+                    <h1 class="text-[#2e54ea]">10,000+</h1>
+                    <p class="text-[#333333]">Trips Booked</p>
+                </div>
+            </div>
+            <button class="bg-none border-2 bordder-[#333333] text-[#333333] px-4 py-2 rounded-full text-sm shadow-lg cursor-pointer">Learn More
+                <i class="fa-solid fa-arrow-up-right-from-square" style="color: #333333;"></i>
+            </button>
+        </div>
+    </div>
+    <div id="DESTINATIONS" class="h-100% bg-gray-100 flex flex-col justify-around items-center gap-5 p-10 shadow-xl">
+        <div class="flex flex-row justify-between items-center px-10 py-5 gap-110">
+            <h1 class="text-5xl font-bold text-[#333333] ">Recommended Destination</h1>
+            <div class="hidden lg:flex flex-row justify-center items-center gap-5">
+                <i class="fa-regular fa-circle-left fa-2xl p-3" style="color: #2e54ea;"></i>
+                <i class="fa-regular fa-circle-right fa-2xl p-3" style="color: #2e54ea;"></i>
+            </div>
+        </div>
+        <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 m-10">
+            <div class="flex flex-col justify-around items-start gap-5 w-100 h-125 rounded-3xl shadow-xl "style="background-color: #ffffff;">
+                <img src="assets/london.jpg" class="rounded-t-3xl">
+                <h1 class="ml-10 text-[#333333] text-2xl font-bold">London</h1>
+                <p class="ml-10 text-gray-500 w-80">Discover the perfect blend of historical landmarks and modern
+                urban life in the heart of London. It is an unmissable
+                destination for a memorable stay.</p>
+                <div class="flex flex-row justify-center items-center gap-15 ml-10 mb-5">
+                    <div class="flex flex-row justify-center items-center gap-3">
+                        <i class="fa-solid fa-location-dot fa-lg" style="color: #2e54ea;"></i>
+                        <h3 class="text-[#333333] font-semibold">London</h3>
+                    </div>
+                    <div class="flex flex-row justify-center items-center gap-3">
+                        <i class="fa-solid fa-star fa-lg" style="color: #2e54ea;"></i>
+                        <h3 class="text-[#333333] font-semibold">4,4</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col justify-around items-start gap-5 w-100 h-125 rounded-3xl shadow-xl "style="background-color: #ffffff;">
+                <img src="assets/bar.jpg" class="rounded-t-3xl w-100 h-full">
+                <h1 class="ml-10 text-[#333333] text-2xl font-bold">Barcelona</h1>
+                <p class="ml-10 text-gray-500 w-80">Succumb to the charm of Barcelona, with its unique
+                architecture, vibrant culture, and Mediterranean lifestyle. The
+                ideal spot for a sunny getaway.</p>
+                <div class="flex flex-row justify-center items-center gap-15 ml-10 mb-5">
+                    <div class="flex flex-row justify-center items-center gap-3">
+                        <i class="fa-solid fa-location-dot fa-lg" style="color: #2e54ea;"></i>
+                        <h3 class="text-[#333333] font-semibold">Barcelona</h3>
+                    </div>
+                    <div class="flex flex-row justify-center items-center gap-3">
+                        <i class="fa-solid fa-star fa-lg" style="color: #2e54ea;"></i>
+                        <h3 class="text-[#333333] font-semibold">4,8</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col justify-around items-start gap-5 w-100 h-125 rounded-3xl shadow-xl "style="background-color: #ffffff;">
+                <img src="assets/eagypt.jpg" class="rounded-t-3xl">
+                <h1 class="ml-10 text-[#333333] text-2xl font-bold">The Pyramids of Giza</h1>
+                <p class="ml-10 text-gray-500 w-80">Explore the ancient grandeur of the Giza Pyramids in the
+                middle of the desert. A fascinating journey into the heart of
+                Egyptian history.</p>
+                <div class="flex flex-row justify-center items-center gap-15 ml-10 mb-5">
+                    <div class="flex flex-row justify-center items-center gap-3">
+                        <i class="fa-solid fa-location-dot fa-lg" style="color: #2e54ea;"></i>
+                        <h3 class="text-[#333333] font-semibold">The Pyramids of Giza</h3>
+                    </div>
+                    <div class="flex flex-row justify-center items-center gap-3">
+                        <i class="fa-solid fa-star fa-lg" style="color: #2e54ea;"></i>
+                        <h3 class="text-[#333333] font-semibold">4,2</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="WHY_US" class="flex flex-col justify-around gap-10 px-10 py-20">
+        <h1 class="text-[#333333] font-bold text-4xl">Why Chose Us ?</h1>
+        <p class="text-gray-500 font-semibold">We make every journey smooth, affordable, and unforgattable</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-15">
+            <div class="flex flex-col justify-center items-start gap-3 p-3 rounded-2xl shadow-xl h-40" style="background-color: #f3f4f6;">
+                <i class="fa-solid fa-award fa-2xl" style="color: #2e54ea;"></i>
+                <h3 class="text-[#333333] text-xl font-bold">Trusted Partners</h3>
+                <p class="text-gray-500 line-clamp-1">We work only whit reliable airlines, hotels,<br>and guides.</p>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-3 p-3 rounded-2xl shadow-xl h-40" style="background-color: #f3f4f6;">
+                <i class="fa-solid fa-calendar fa-2xl" style="color: #2e54ea;"></i>
+                <h3 class="text-[#333333] text-xl font-bold">Seamless Booking</h3>
+                <p class="text-gray-500 line-clamp-1">Flights, hotels, and tours in one easy<br>platform.</p>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-3 p-3 rounded-2xl shadow-xl h-40" style="background-color: #f3f4f6;">
+                <i class="fa-solid fa-money-check-dollar fa-2xl" style="color: #2e54ea;"></i>
+                <h3 class="text-[#333333] text-xl font-bold">Best Price Guarantee</h3>
+                <p class="text-gray-500">Exclusive deals you won't find elsewhere.</p>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-3 p-3 rounded-2xl shadow-xl h-40" style="background-color: #f3f4f6;">
+                <i class="fa-solid fa-headset fa-2xl" style="color: #2e54ea;"></i>
+                <h3 class="text-[#333333] text-xl font-bold">24/7 Support</h3>
+                <p class="text-gray-500 line-clamp-1">Assistance whenever you need it,<br>wherever you are.</p>
+            </div>
+        </div>
+    </div>
+    <div id="COMMENT" class="h-screen flex flex-col justify-center gap-20 px-20" style="background-color: #f3f4f6;">
+        <h1 class="text-4xl font-bold text-[#333333]">Our Customers Say</h1>
+        <p class="text-gray-500 font-semibold">Hear What Travelers Are Saying About their Experiences</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            <div class="flex flex-col justify-center items-start gap-5 p-5 rounded-2xl w-100 h-60 shadow-xl" style="background-color: #ffffff;">
+                <div class="flex flex-row justify-between items-center gap-15">
+                    <div class="flex flex-row justify-center items-center gap-3">
+                        <img src="assets/profil1.jpg" class="w-10 h-10 rounded-full">
+                        <h4 class="text-[#333333] font-bold">Mehrab Zahedbeigi</h4>
+                    </div>
+                    <div class="flex flex-row justify-center items-center gap-1">
+                        <h4 class="text-[#333333] font-bold">4.9</h4>
+                        <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    </div>
+                </div>
+                <p class="text-gray-500 font-semibold">My first experience using this app was amazing. The itinerary
+                was already well-arranged, so I could just enjoy my vacation
+                without any hassle. The package price was also much cheaper
+                compared to booking everything manually.</p>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5 p-5 rounded-2xl w-100 h-60 shadow-xl" style="background-color: #ffffff;">
+                <div class="flex flex-row justify-between items-center gap-15">
+                    <div class="flex flex-row justify-center items-center gap-3">
+                        <img src="assets/profil2.jpg" class="w-10 h-10 rounded-full">
+                        <h4 class="text-[#333333] font-bold">Simon Robben</h4>
+                    </div>
+                    <div class="flex flex-row justify-center items-center gap-1">
+                        <h4 class="text-[#333333] font-bold">4.7</h4>
+                        <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    </div>
+                </div>
+                <p class="text-gray-500 font-semibold">I usually struggle to find destinations that fit my budget,
+                but with the recommendation feature, I found my dream trip
+                without worrying about overspending. Truly helpful!</p>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5 p-5 rounded-2xl w-100 h-60 shadow-xl" style="background-color: #ffffff;">
+                <div class="flex flex-row justify-between items-center gap-15">
+                    <div class="flex flex-row justify-center items-center gap-3">
+                        <img src="assets/profil3.jpg" class="w-10 h-10 rounded-full">
+                        <h4 class="text-[#333333] font-bold">David William</h4>
+                    </div>
+                    <div class="flex flex-row justify-center items-center gap-1">
+                        <h4 class="text-[#333333] font-bold">4.8</h4>
+                        <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    </div>
+                </div>
+                <p class="text-gray-500 font-semibold">The customer support service was fast and friendly. When my
+                flight schedule changed, they immediately helped me rearrange
+                everything without any hassle. I'm very satisfied with their
+                service!"</p>
+            </div>
+        </div>
+    </div>
+    <footer class="px-20 py-30" style="background-color: #333333;">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+            <div class="flex flex-col justify-center items-start gap-5 mb-15">
+                <h1 class="text-[#ffffff] text-xl font-bold"><a href="#HOME">BEST <span class="text-[#2e54ea]">AGENCY.</span></a></h1>
+                <p class="text-gray-500 font-semibold">Hear What Travelers Are Saying<br>About Their Experiences</p>
+                <div class="flex flex-row justify-center items-center gap-4">
+                   <i class="fa-brands fa-facebook fa-lg cursor-pointer" style="color: rgb(255, 255, 255);"></i>
+                   <i class="fa-brands fa-instagram fa-lg cursor-pointer" style="color: #2e54ea;"></i>
+                   <i class="fa-brands fa-x-twitter fa-lg cursor-pointer" style="color: rgb(255, 255, 255);"></i>
+                   <i class="fa-brands fa-youtube fa-lg cursor-pointer" style="color: rgb(255, 255, 255);"></i>
+                </div>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5">
+                <h2 class="text-[#ffffff] text-xl font-bold">Quick Links</h2>
+                <ul class="flex flex-col justify-center items-start gap-3">
+                    <li><a href="#HOME" class="text-gray-500 font-semibold">HOME</a></li>
+                    <li><a href="#ABOUT_US" class="text-gray-500 font-semibold">ABOUT_US</a></li>
+                    <li><a href="#DESTINATIONS" class="text-gray-500 font-semibold">DESTINATIONS</a></li>
+                    <li><a href="#WHY_US" class="text-gray-500 font-semibold">WHY_US</a></li>
+                    <li><a href="#COMMENT" class="text-gray-500 font-semibold">COMMENT</a></li>
+                </ul>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5">
+                <h2 class="text-[#ffffff] text-xl font-bold">Other</h2>
+                <ul class="flex flex-col justify-center items-start gap-3">
+                    <li><a href="#" class="text-gray-500 font-semibold">FAQs</a></li>
+                    <li><a href="#" class="text-gray-500 font-semibold">Blog</a></li>
+                    <li><a href="#" class="text-gray-500 font-semibold">Careers</a></li>
+                    <li><a href="#" class="text-gray-500 font-semibold">How To Book</a></li>
+                    <li><a href="#" class="text-gray-500 font-semibold">Help Center</a></li>
+                </ul>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5 relative">
+                <h4 class="text-[#ffffff] text-xl font-bold">Newsletter</h4>
+                <input type="email" placeholder="Enter your E-mail here" class="bg-none border-2 border-gray-500 px-5 py-4 rounded-full text-gray-500 w-90">
+                <button class="absolute px-4 py-2 rounded-full text-[#ffffff] left-67 top-28 cursor-pointer" style="background-color: #2e54ea;">Submit</button>
+            </div>
+        </div>
+        <hr class="mt-20 mb-5">
+        <p class="text-[#ffffff] text-lg font-bold">Copyright<i class="fa-regular fa-copyright fa-sm" style="color: #2e54ea;"></i>2026.ALL Right Reseved</p>
+    </footer>
+</body>
+</html>
